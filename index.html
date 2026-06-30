@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Barbearia Navalha & Co — cortes clássicos, barba e cuidado masculino em um ambiente que é a sua segunda casa." />
+  <title>Navalha &amp; Co · Barbearia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <nav class="nav container">
+      <a href="#topo" class="brand"><span class="brand-mark">✂</span> Navalha <span class="amp">&amp;</span> Co</a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#equipe">Barbeiros</a></li>
+        <li><a href="#agendar">Contato</a></li>
+        <li><a href="#agendar" class="btn btn-primary">Agendar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Tradição desde 2012</p>
+        <h1>Estilo é<br /><span>questão de detalhe</span></h1>
+        <p class="lead">Cortes clássicos e modernos, barba bem feita e aquele cuidado que só uma barbearia de verdade entrega.</p>
+        <div class="hero-actions">
+          <a href="#agendar" class="btn btn-primary">Agendar horário</a>
+          <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Tabela de serviços</p>
+          <h2>O que oferecemos</h2>
+        </div>
+        <div class="price-list">
+          <div class="price-item"><div><h3>Corte Clássico</h3><p>Tesoura e máquina, finalização com toalha quente.</p></div><span class="dots"></span><span class="value">R$ 45</span></div>
+          <div class="price-item"><div><h3>Barba Completa</h3><p>Modelagem, navalha, toalha quente e balm.</p></div><span class="dots"></span><span class="value">R$ 40</span></div>
+          <div class="price-item"><div><h3>Corte + Barba</h3><p>O combo completo para sair impecável.</p></div><span class="dots"></span><span class="value">R$ 75</span></div>
+          <div class="price-item"><div><h3>Corte Infantil</h3><p>Paciência e cuidado para os pequenos.</p></div><span class="dots"></span><span class="value">R$ 35</span></div>
+          <div class="price-item"><div><h3>Pezinho / Acabamento</h3><p>Retoque rápido para manter o visual.</p></div><span class="dots"></span><span class="value">R$ 20</span></div>
+          <div class="price-item"><div><h3>Sobrancelha</h3><p>Alinhamento na navalha ou pinça.</p></div><span class="dots"></span><span class="value">R$ 15</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Nosso trabalho</p>
+          <h2>Galeria</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Corte masculino" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Barbeiro fazendo a barba" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" alt="Ambiente da barbearia" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=80" alt="Cliente sendo atendido" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Ferramentas de barbeiro" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80" alt="Detalhe de corte" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="equipe" class="team">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Quem cuida do seu visual</p>
+          <h2>Nossos barbeiros</h2>
+        </div>
+        <div class="team-grid">
+          <article class="barber"><div class="avatar" style="--img:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80')"></div><h3>Rafael Lima</h3><p>Especialista em fade</p></article>
+          <article class="barber"><div class="avatar" style="--img:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80')"></div><h3>Bruno Souza</h3><p>Mestre da navalha</p></article>
+          <article class="barber"><div class="avatar" style="--img:url('https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80')"></div><h3>Diego Martins</h3><p>Cortes clássicos</p></article>
+          <article class="barber"><div class="avatar" style="--img:url('https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80')"></div><h3>André Rocha</h3><p>Barba & estilo</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendar" class="booking">
+      <div class="container booking-inner">
+        <div class="booking-text">
+          <p class="eyebrow">Bora marcar?</p>
+          <h2>Agende seu horário</h2>
+          <p>Escolha o serviço e a gente confirma o melhor horário pra você no WhatsApp.</p>
+          <ul class="info-lines">
+            <li><strong>Endereço</strong> Rua da Barbearia, 77 — Vila Nova</li>
+            <li><strong>Funcionamento</strong> Ter a Sáb · 9h às 20h</li>
+            <li><strong>WhatsApp</strong> (11) 90000-0000</li>
+          </ul>
+        </div>
+        <form class="booking-form" onsubmit="return false;">
+          <label>Nome<input type="text" placeholder="Seu nome" required /></label>
+          <label>WhatsApp<input type="tel" placeholder="(11) 90000-0000" required /></label>
+          <label>Serviço
+            <select>
+              <option>Corte Clássico</option>
+              <option>Barba Completa</option>
+              <option>Corte + Barba</option>
+              <option>Corte Infantil</option>
+            </select>
+          </label>
+          <label>Dia preferido<input type="text" placeholder="Ex: sábado de manhã" /></label>
+          <button type="submit" class="btn btn-primary">Confirmar agendamento</button>
+          <small>Demonstração · este formulário não envia dados.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand"><span class="brand-mark">✂</span> Navalha &amp; Co</span>
+      <p>Rua da Barbearia, 77 — Vila Nova · (11) 90000-0000</p>
+      <p class="muted">© <span id="year"></span> Navalha &amp; Co · Template de demonstração.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
